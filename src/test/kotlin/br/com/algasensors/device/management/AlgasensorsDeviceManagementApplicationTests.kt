@@ -1,0 +1,13 @@
+package br.com.algasensors.device.management
+
+import org.junit.jupiter.api.Test
+import org.springframework.boot.test.context.SpringBootTest
+
+@SpringBootTest
+class AlgasensorsDeviceManagementApplicationTests {
+
+    @Test
+    fun contextLoads() {
+    }
+
+}
